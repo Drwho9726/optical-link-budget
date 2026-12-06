@@ -1,0 +1,31 @@
+{
+  "launch_dbm": 0.0,
+  "fiber_loss_db": 8.0,
+  "connector_loss_db": 1.0,
+  "splice_loss_db": 0.4,
+  "system_margin_db": 3.0,
+  "received_dbm": -12.4,
+  "rows": [
+    {
+      "rb_Gbps": 2.5,
+      "pr_dbm": -12.4,
+      "ber_at_pr": 0.0,
+      "sensitivity_1e-9_dbm": -23.562887179604708,
+      "margin_db": 11.162887179604708
+    },
+    {
+      "rb_Gbps": 10.0,
+      "pr_dbm": -12.4,
+      "ber_at_pr": 1.0740692204192284e-308,
+      "sensitivity_1e-9_dbm": -20.53607294621223,
+      "margin_db": 8.136072946212229
+    },
+    {
+      "rb_Gbps": 25.0,
+      "pr_dbm": -12.4,
+      "ber_at_pr": 6.708058973946113e-125,
+      "sensitivity_1e-9_dbm": -18.527231334899703,
+      "margin_db": 6.127231334899703
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+source,sigma_lambda_nm,D_ps_nm_km,BL_limit_Gbps_km
+DFB,0.1,17.0,147058823529.41
+FP-LD,1.0,17.0,14705882352.94
+LED,3.0,17.0,4901960784.31

@@ -1,0 +1,23 @@
+{
+  "title": "optical-link-budget: analytical IM/DD OOK link budget and BER model",
+  "description": "Receiver shot+thermal noise OOK BER, sensitivity, finite-extinction-ratio penalty and dispersion B*L limit. Analytical only; no measured data.",
+  "creators": [
+    {
+      "name": "Drwho9726"
+    }
+  ],
+  "license": {
+    "id": "MIT"
+  },
+  "upload_type": "software",
+  "access_right": "open",
+  "keywords": [
+    "optical communications",
+    "link budget",
+    "BER",
+    "OOK",
+    "extinction ratio",
+    "dispersion"
+  ],
+  "notes": "All results are analytical/synthetic. No measured data, hardware validation or unauthorized third-party data are included."
+}
