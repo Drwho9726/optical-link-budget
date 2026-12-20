@@ -41,7 +41,7 @@ Receiver-noise-limited analytical model; no ISI, no chirp, no APD excess-noise f
 
 ## License
 
-MIT. Archive releases on Zenodo for a citable DOI (see `.zenodo.json`).
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (`LicenseRef-MITNC-1.0`). Archive releases on Zenodo for a citable DOI (see `.zenodo.json`).
 
 ## Repository layout
 

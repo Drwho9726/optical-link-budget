@@ -1,6 +1,6 @@
 # 第三方组件与文献说明
 
-本仓库代码以 MIT 许可证发布。以下组件不随仓库打包，由用户安装。
+本仓库自有代码以 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（`LicenseRef-MITNC-1.0`）发布。以下组件不随仓库打包，由用户安装。
 
 ## 运行依赖
 
