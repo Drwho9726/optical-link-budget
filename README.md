@@ -1,5 +1,7 @@
 # optical-link-budget
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 Analytical IM/DD OOK optical link budget and BER model. 解析式 IM/DD OOK 光链路预算与误码率模型。
 
 Analytical IM/DD OOK link budget and BER model with reproducible scripts. 解析式 IM/DD OOK 光链路预算与误码率模型，含可复现脚本；全部结果为解析/仿真，无实测。
